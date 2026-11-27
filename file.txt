@@ -1,0 +1,6 @@
+/components
+  ├─ Header.tsx       → contiene logo y menú personalizado
+  ├─ ProductCard.tsx  → muestra cada producto con galería y botones
+  ├─ Cart.tsx         → panel y lógica del carrito deslizable
+  ├─ DarkModeToggle.tsx → botón para modo oscuro
+  ├─ Footer.tsx       → enlaces sociales y contacto
